@@ -91,6 +91,13 @@ Example notebooks
 
    ../notebooks/formulary/*
 
+See Also
+========
+
+- `PlasmaFormulary.jl <https://github.com/JuliaPlasma/PlasmaFormulary.jl>`_
+  is a plasma formulary package for the Julia programming language,
+  developed as part of `JuliaPlasma <https://github.com/JuliaPlasma>`_.
+
 API
 ===
 

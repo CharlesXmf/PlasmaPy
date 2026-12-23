@@ -1,0 +1,3 @@
+Added links to `JuliaPlasma <https://github.com/JuliaPlasma>`_ and
+`PlasmaFormulary.jl <https://github.com/JuliaPlasma/PlasmaFormulary.jl>`_
+in the documentation.
